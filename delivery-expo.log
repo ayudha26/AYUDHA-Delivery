@@ -1,0 +1,16 @@
+env: load .env
+env: export EXPO_PUBLIC_SUPABASE_URL EXPO_PUBLIC_SUPABASE_ANON_KEY SUPABASE_SERVICE_ROLE_KEY JWT_SECRET EXPO_PUBLIC_RESEND_API_KEY
+Starting project at C:\Users\NuthanR\OneDrive - CHIMERA TECHNOLOGIES PVT LTD\Working Folder\AYUDHA-main\AYUDHA-delivery
+Starting Metro Bundler
+warning: Bundler cache is empty, rebuilding (this may take a minute)
+The following packages should be updated for best compatibility with the installed expo version:
+  expo@54.0.33 - expected version: ~54.0.34
+  @types/react@18.3.28 - expected version: ~19.1.10
+Your project may not work correctly until you install the expected versions of the packages.
+Waiting on http://localhost:8087
+Logs for your project will appear below.
+Web .\index.ts ▓▓▓▓▓▓▓▓░░░░░░░░ 50.4% (28/46)
+Web .\index.ts ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85.2% (210/277)
+Web .\index.ts ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 85.2% (344/381)
+Web Bundled 12312ms index.ts (425 modules)
+ LOG  [web] Logs will appear in the browser console
